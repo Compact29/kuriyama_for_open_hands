@@ -1,0 +1,293 @@
+{
+  "projectName": "kuriyama-react",
+  "inputJson": "/home/edem2/proga/andrew_robust_variant/figma_fighter/react_project_generator/figma_trees/kuriyama/figma-node-tree.objects-full.json",
+  "nodeCount": 126,
+  "fonts": [
+    {
+      "family": "Glametrix",
+      "variants": [
+        {
+          "italic": false,
+          "weight": 500
+        },
+        {
+          "italic": false,
+          "weight": 700
+        }
+      ],
+      "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Glametrix:wght@500;700&display=swap"
+    },
+    {
+      "family": "Han Zi",
+      "variants": [
+        {
+          "italic": false,
+          "weight": 400
+        }
+      ],
+      "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Han+Zi:wght@400&display=swap"
+    },
+    {
+      "family": "Inter",
+      "variants": [
+        {
+          "italic": false,
+          "weight": 400
+        }
+      ],
+      "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Inter:wght@400&display=swap"
+    },
+    {
+      "family": "UA-brand",
+      "variants": [
+        {
+          "italic": false,
+          "weight": 700
+        }
+      ],
+      "googleFontsUrl": "https://fonts.googleapis.com/css2?family=UA-brand:wght@700&display=swap"
+    }
+  ],
+  "localFontAssets": {
+    "Glametrix:0:500:Glametrix.woff2": "/generated-fonts/Glametrix-500.woff2",
+    "Glametrix:0:700:Glametrix.woff2": "/generated-fonts/Glametrix-700.woff2",
+    "UA-brand:0:700:ua-BRAND-bold.woff2": "/generated-fonts/UA-brand-700.woff2"
+  },
+  "missingFonts": [
+    {
+      "family": "Han Zi",
+      "weight": 400,
+      "italic": false
+    },
+    {
+      "family": "Inter",
+      "weight": 400,
+      "italic": false
+    }
+  ],
+  "imageRefs": {
+    "72a4db5cc7b9c162c4623e0d9ccc1e29847c390d": "/generated-assets/named/Desktop_-_48/slide_6/img.png",
+    "c4680f55cb182032d34cf874a4314dd197e0d366": "/generated-assets/named/Desktop_-_48/slide_7/back/Vector.png",
+    "ed284d7e1bb6a1495092dfcbea0aec18ec9bdd12": "/generated-assets/named/Desktop_-_48/slide_7/back/Rectangle_141.jpg",
+    "6fab6bc482077779fae4840acf9a4df51e6e9673": "/generated-assets/named/Desktop_-_48/slide_5/big.png",
+    "51071b70f4cf6e9124efc7ef628fa490ef79bc87": "/generated-assets/named/Desktop_-_48/slide_5/small_3.png",
+    "bb1b8de41c2cf49f87ace468b975fd81a22556ed": "/generated-assets/named/Desktop_-_48/slide_5/small_2.png",
+    "e7091b59dc45748e23b6b9e57bf19ee712caef08": "/generated-assets/named/Desktop_-_48/slide_5/small_1.png",
+    "3f8fb6036664daa6ec1c9fe08ec50770800ad837": "/generated-assets/named/Desktop_-_48/slide_4/image_115.png",
+    "f532b94f3b345dd2b450b4eb9d8e8c8f2400270e": "/generated-assets/named/Desktop_-_48/slide_4/insect-background-closeup-pollination-beauty_1.png",
+    "074d758241f928919477df35c015768d110d72cb": "/generated-assets/named/Desktop_-_48/slide_3/img_3.png",
+    "fdbf96bf60105a87985b39d3f646645a79d510f3": "/generated-assets/named/Desktop_-_48/slide_3/img_2.png",
+    "775bcf41b6c08765e2efd365da3abb18193562d0": "/generated-assets/named/Desktop_-_48/slide_3/img_1.png",
+    "6c3c18fc8eec91bad1f39454269544266ac91644": "/generated-assets/named/Desktop_-_48/slide_2/img_center.png",
+    "7aff7fb66ea073015e81005b46ce7e124ad4b15b": "/generated-assets/named/Desktop_-_48/slide_1/гл_экран_фон_1.png",
+    "044124ed61ce17ea8c6ce02ead470a563585884c": "/generated-assets/named/Desktop_-_48/slide_1/imgs/Rectangle_302.png",
+    "e05e6c96dc1839bea6256be2249e5055d6a1d6c2": "/generated-assets/named/Desktop_-_48/slide_1/imgs/Rectangle_303.png"
+  },
+  "namedImageAssets": {
+    "desktop_-_48/slide_6/img": "/generated-assets/named/Desktop_-_48/slide_6/img.png",
+    "desktop_-_48/slide_7/back/vector": "/generated-assets/named/Desktop_-_48/slide_7/back/Vector.png",
+    "desktop_-_48/slide_7/back/rectangle_141": "/generated-assets/named/Desktop_-_48/slide_7/back/Rectangle_141.jpg",
+    "desktop_-_48/slide_5/big": "/generated-assets/named/Desktop_-_48/slide_5/big.png",
+    "desktop_-_48/slide_5/small_3": "/generated-assets/named/Desktop_-_48/slide_5/small_3.png",
+    "desktop_-_48/slide_5/small_2": "/generated-assets/named/Desktop_-_48/slide_5/small_2.png",
+    "desktop_-_48/slide_5/small_1": "/generated-assets/named/Desktop_-_48/slide_5/small_1.png",
+    "desktop_-_48/slide_4/image_115": "/generated-assets/named/Desktop_-_48/slide_4/image_115.png",
+    "desktop_-_48/slide_4/insect-background-closeup-pollination-beauty_1": "/generated-assets/named/Desktop_-_48/slide_4/insect-background-closeup-pollination-beauty_1.png",
+    "desktop_-_48/slide_3/img_3": "/generated-assets/named/Desktop_-_48/slide_3/img_3.png",
+    "desktop_-_48/slide_3/img_2": "/generated-assets/named/Desktop_-_48/slide_3/img_2.png",
+    "desktop_-_48/slide_3/img_1": "/generated-assets/named/Desktop_-_48/slide_3/img_1.png",
+    "desktop_-_48/slide_2/img_center": "/generated-assets/named/Desktop_-_48/slide_2/img_center.png",
+    "desktop_-_48/slide_1/гл_экран_фон_1": "/generated-assets/named/Desktop_-_48/slide_1/гл_экран_фон_1.png",
+    "desktop_-_48/slide_1/imgs/rectangle_302": "/generated-assets/named/Desktop_-_48/slide_1/imgs/Rectangle_302.png",
+    "desktop_-_48/slide_1/imgs/rectangle_303": "/generated-assets/named/Desktop_-_48/slide_1/imgs/Rectangle_303.png"
+  },
+  "unsupportedTypes": [],
+  "llmFallback": {
+    "enabled": false,
+    "model": null,
+    "baseUrl": "https://api.openai.com/v1/chat/completions",
+    "timeoutSeconds": 90.0,
+    "maxSiblings": 2,
+    "forceTypes": [],
+    "apiKeyConfigured": false
+  },
+  "llmEstimatedCandidateCount": 0,
+  "llmEnhancedNodes": [],
+  "llmFallbackCandidates": [],
+  "llmConfigurationError": null,
+  "llmErrors": [
+    {
+      "nodeId": "888:809",
+      "name": "Vector 197",
+      "type": "VECTOR",
+      "className": "node-desktop_-_48-vector_197-888-809",
+      "reasons": [
+        "vector-like node type VECTOR"
+      ],
+      "error": "fallback disabled, FIGMA_FIGHTER_LLM_MODEL is not set, FIGMA_FIGHTER_LLM_API_KEY is not set"
+    },
+    {
+      "nodeId": "888:812",
+      "name": "Arrow 22",
+      "type": "VECTOR",
+      "className": "node-desktop_-_48-arrow_22-888-812",
+      "reasons": [
+        "vector-like node type VECTOR",
+        "fill override table present"
+      ],
+      "error": "fallback disabled, FIGMA_FIGHTER_LLM_MODEL is not set, FIGMA_FIGHTER_LLM_API_KEY is not set"
+    },
+    {
+      "nodeId": "888:814",
+      "name": "Vector 182",
+      "type": "VECTOR",
+      "className": "node-desktop_-_48-vector_182-888-814",
+      "reasons": [
+        "vector-like node type VECTOR"
+      ],
+      "error": "fallback disabled, FIGMA_FIGHTER_LLM_MODEL is not set, FIGMA_FIGHTER_LLM_API_KEY is not set"
+    },
+    {
+      "nodeId": "888:816",
+      "name": "Vector 84",
+      "type": "VECTOR",
+      "className": "node-desktop_-_48-vector_84-888-816",
+      "reasons": [
+        "vector-like node type VECTOR"
+      ],
+      "error": "fallback disabled, FIGMA_FIGHTER_LLM_MODEL is not set, FIGMA_FIGHTER_LLM_API_KEY is not set"
+    },
+    {
+      "nodeId": "888:817",
+      "name": "Union",
+      "type": "BOOLEAN_OPERATION",
+      "className": "node-desktop_-_48-union-888-817",
+      "reasons": [
+        "vector-like node type BOOLEAN_OPERATION"
+      ],
+      "error": "fallback disabled, FIGMA_FIGHTER_LLM_MODEL is not set, FIGMA_FIGHTER_LLM_API_KEY is not set"
+    },
+    {
+      "nodeId": "888:820",
+      "name": "Union",
+      "type": "BOOLEAN_OPERATION",
+      "className": "node-desktop_-_48-union-888-820",
+      "reasons": [
+        "vector-like node type BOOLEAN_OPERATION"
+      ],
+      "error": "fallback disabled, FIGMA_FIGHTER_LLM_MODEL is not set, FIGMA_FIGHTER_LLM_API_KEY is not set"
+    },
+    {
+      "nodeId": "888:823",
+      "name": "Union",
+      "type": "BOOLEAN_OPERATION",
+      "className": "node-desktop_-_48-union-888-823",
+      "reasons": [
+        "vector-like node type BOOLEAN_OPERATION"
+      ],
+      "error": "fallback disabled, FIGMA_FIGHTER_LLM_MODEL is not set, FIGMA_FIGHTER_LLM_API_KEY is not set"
+    },
+    {
+      "nodeId": "I888:834;182:144",
+      "name": "Ellipse 24",
+      "type": "ELLIPSE",
+      "className": "node-lead_button-subtract-ellipse_24-i888-834-182-144",
+      "reasons": [
+        "non-trivial arc geometry"
+      ],
+      "error": "fallback disabled, FIGMA_FIGHTER_LLM_MODEL is not set, FIGMA_FIGHTER_LLM_API_KEY is not set"
+    },
+    {
+      "nodeId": "I888:834;182:142",
+      "name": "Subtract",
+      "type": "BOOLEAN_OPERATION",
+      "className": "node-slide_6-lead_button-subtract-i888-834-182-142",
+      "reasons": [
+        "vector-like node type BOOLEAN_OPERATION"
+      ],
+      "error": "fallback disabled, FIGMA_FIGHTER_LLM_MODEL is not set, FIGMA_FIGHTER_LLM_API_KEY is not set"
+    },
+    {
+      "nodeId": "888:834",
+      "name": "lead button",
+      "type": "INSTANCE",
+      "className": "node-desktop_-_48-slide_6-lead_button-888-834",
+      "reasons": [
+        "interaction: ON_HOVER -> NODE -> CHANGE_TO -> SMART_ANIMATE",
+        "transition: transitionNodeID=182:149 duration=300 easing=EASE_OUT"
+      ],
+      "error": "fallback disabled, FIGMA_FIGHTER_LLM_MODEL is not set, FIGMA_FIGHTER_LLM_API_KEY is not set"
+    },
+    {
+      "nodeId": "888:850",
+      "name": "Vector 70",
+      "type": "VECTOR",
+      "className": "node-slide_7-form-vector_70-888-850",
+      "reasons": [
+        "vector-like node type VECTOR"
+      ],
+      "error": "fallback disabled, FIGMA_FIGHTER_LLM_MODEL is not set, FIGMA_FIGHTER_LLM_API_KEY is not set"
+    },
+    {
+      "nodeId": "888:851",
+      "name": "Vector 71",
+      "type": "VECTOR",
+      "className": "node-slide_7-form-vector_71-888-851",
+      "reasons": [
+        "vector-like node type VECTOR"
+      ],
+      "error": "fallback disabled, FIGMA_FIGHTER_LLM_MODEL is not set, FIGMA_FIGHTER_LLM_API_KEY is not set"
+    },
+    {
+      "nodeId": "888:854",
+      "name": "Vector 82",
+      "type": "VECTOR",
+      "className": "node-desktop_-_48-slide_7-vector_82-888-854",
+      "reasons": [
+        "vector-like node type VECTOR"
+      ],
+      "error": "fallback disabled, FIGMA_FIGHTER_LLM_MODEL is not set, FIGMA_FIGHTER_LLM_API_KEY is not set"
+    },
+    {
+      "nodeId": "888:858",
+      "name": "Vector 81",
+      "type": "VECTOR",
+      "className": "node-desktop_-_48-slide_7-vector_81-888-858",
+      "reasons": [
+        "vector-like node type VECTOR"
+      ],
+      "error": "fallback disabled, FIGMA_FIGHTER_LLM_MODEL is not set, FIGMA_FIGHTER_LLM_API_KEY is not set"
+    },
+    {
+      "nodeId": "I888:908;404:332",
+      "name": "Frame 67",
+      "type": "INSTANCE",
+      "className": "node-frame_77-group_40-frame_67-i888-908-404-332",
+      "reasons": [
+        "interaction: ON_HOVER -> NODE -> CHANGE_TO -> SMART_ANIMATE",
+        "transition: transitionNodeID=191:41 duration=300 easing=EASE_OUT"
+      ],
+      "error": "fallback disabled, FIGMA_FIGHTER_LLM_MODEL is not set, FIGMA_FIGHTER_LLM_API_KEY is not set"
+    },
+    {
+      "nodeId": "888:916",
+      "name": "Vector 181",
+      "type": "VECTOR",
+      "className": "node-desktop_-_48-vector_181-888-916",
+      "reasons": [
+        "vector-like node type VECTOR"
+      ],
+      "error": "fallback disabled, FIGMA_FIGHTER_LLM_MODEL is not set, FIGMA_FIGHTER_LLM_API_KEY is not set"
+    },
+    {
+      "nodeId": "888:918",
+      "name": "Vector 85",
+      "type": "VECTOR",
+      "className": "node-desktop_-_48-vector_85-888-918",
+      "reasons": [
+        "vector-like node type VECTOR"
+      ],
+      "error": "fallback disabled, FIGMA_FIGHTER_LLM_MODEL is not set, FIGMA_FIGHTER_LLM_API_KEY is not set"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+/* Generated from Figma text styles. Families: Glametrix, Han Zi, Inter, UA-brand */
+@import url("https://fonts.googleapis.com/css2?family=Han+Zi:wght@400&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400&display=swap");
+
+@font-face {
+  font-family: Glametrix;
+  src: local("Glametrix"), local("Glametrix"), url("/generated-fonts/Glametrix-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: Glametrix;
+  src: local("Glametrix"), local("GlametrixBold"), url("/generated-fonts/Glametrix-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: UA-brand;
+  src: local("UA-brand"), local("UA-brand-Bold"), url("/generated-fonts/UA-brand-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
